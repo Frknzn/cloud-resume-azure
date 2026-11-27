@@ -1,0 +1,56 @@
+# Cloud Resume Challenge — Azure
+
+My resume as a serverless web app on Azure, built end to end with CI/CD and Infrastructure as Code.
+
+**Live site:** _TODO_ · **Status:** 🚧 in progress (target: 2026-12-06)
+
+## Architecture
+
+```
+Browser ──► Azure Static Web Apps (HTML/CSS/JS)
+   │
+   └─ fetch /api/visitors ──► Azure Function (Python, Flex Consumption)
+                                   │
+                                   └──► Azure Cosmos DB for NoSQL (free tier)
+
+GitHub ──► GitHub Actions (test → deploy, OIDC) ──► Azure
+Terraform (infra/) ──► all Azure resources
+```
+
+_TODO: replace with a proper diagram (docs/architecture.png)._
+
+## Repository layout
+
+| Folder | Contents |
+|---|---|
+| `frontend/` | Static resume site (HTML, CSS, vanilla JS) |
+| `api/` | Visitor counter Azure Function (Python) + tests |
+| `infra/` | Terraform configuration for all Azure resources |
+| `docs/` | Diagrams and notes |
+
+## Key decisions
+
+| Decision | Choice | Why |
+|---|---|---|
+| Hosting | Static Web Apps (Free) | Free HTTPS, global static content, GitHub integration |
+| API | Separate Function App on Flex Consumption | Linux Consumption is legacy for new apps; separate app = explicit CORS & config |
+| Database | Cosmos DB for NoSQL, free tier | One free-tier account per subscription; throughput capped at DB level |
+| IaC | Terraform | Multi-cloud skill, widely used |
+| CI/CD auth | GitHub OIDC (federated credentials) | No long-lived secrets in the repo |
+
+## Cost
+
+_TODO: monthly cost estimate + budget alert screenshot._
+
+## What I learned
+
+_TODO_
+
+## Roadmap
+
+- [ ] Phase 1 — Repo, budget alert, static resume
+- [ ] Phase 2 — Static Web Apps live
+- [ ] Phase 3 — Cosmos DB + visitor counter Function
+- [ ] Phase 4 — Tests + CI/CD with OIDC
+- [ ] Phase 5 — Terraform: rebuild everything from code
+- [ ] Phase 6 — Docs, diagram, cleanup, v1.0

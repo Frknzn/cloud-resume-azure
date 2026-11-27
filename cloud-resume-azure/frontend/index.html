@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>[Your Name] — Cloud Engineering</title>
+  <meta name="description" content="Resume of [Your Name], Management Information Systems student focused on cloud engineering.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <h1>[Your Name]</h1>
+      <p class="role">Aspiring Cloud Engineer · Management Information Systems Student</p>
+      <p class="location">Bursa, Türkiye</p>
+      <nav class="links" aria-label="Contact links">
+        <a href="mailto:[your.email@example.com]">Email</a>
+        <a href="https://github.com/[your-github]">GitHub</a>
+        <a href="https://www.linkedin.com/in/[your-linkedin]">LinkedIn</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Summary</h2>
+      <p>
+        Third-year Management Information Systems student building toward a cloud engineering career.
+        Experienced in containerized backend systems and research projects funded by TÜBİTAK.
+        This site itself runs on Azure — see the <a href="https://github.com/[your-github]/cloud-resume-azure">source and infrastructure code</a>.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Cloud Resume Challenge — Azure</h3>
+          <span class="meta">2026</span>
+        </div>
+        <p class="stack">Azure Static Web Apps · Azure Functions (Python) · Cosmos DB · Terraform · GitHub Actions</p>
+        <ul>
+          <li>Built this resume as a serverless app with a visitor counter API backed by Cosmos DB.</li>
+          <li>Provisioned all resources with Terraform and deployed through a GitHub Actions pipeline using OIDC.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Uni_Com — Multi-tenant University Communication Platform</h3>
+          <span class="meta">TÜBİTAK 1005</span>
+        </div>
+        <p class="stack">Node.js · TypeScript · MongoDB · Redis · MinIO · Socket.IO · Docker · K3s</p>
+        <ul>
+          <li>Containerized the application stack and migrated the database to a dedicated MongoDB server.</li>
+          <li>Built real-time messaging with Socket.IO and object storage with MinIO.</li>
+          <li>Maintained 389 automated tests across 30 suites.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>IoT &amp; LLM-based Agricultural Decision Support System</h3>
+          <span class="meta">TÜBİTAK-funded research</span>
+        </div>
+        <ul>
+          <li>[TODO: your role and one concrete contribution]</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>B.Sc. Management Information Systems</h3>
+          <span class="meta">Expected June 2027</span>
+        </div>
+        <p>Bursa Uludağ University, İnegöl Faculty of Business</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Cloud</dt><dd>Microsoft Azure (Static Web Apps, Functions, Cosmos DB)</dd>
+        <dt>DevOps</dt><dd>Docker, Kubernetes (K3s), Terraform, GitHub Actions</dd>
+        <dt>Languages</dt><dd>TypeScript, Python</dd>
+        <dt>Data</dt><dd>MongoDB, Redis, Cosmos DB</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Certifications</h2>
+      <p>[TODO: e.g. AZ-900 / AZ-104 — in progress]</p>
+    </section>
+
+    <footer class="footer">
+      <p>Visitors: <span id="visitor-count" aria-live="polite">—</span></p>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

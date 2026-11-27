@@ -1,0 +1,35 @@
+# --- Secrets: never commit ---
+local.settings.json
+*.env
+.env*
+*.publishsettings
+*.pfx
+
+# --- Python / Azure Functions ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.python_packages/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# --- Terraform ---
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+!example.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+.terraform.tfstate.lock.info
+
+# --- Editors / OS ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
