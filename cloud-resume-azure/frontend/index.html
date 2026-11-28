@@ -3,20 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Your Name] — Cloud Engineering</title>
-  <meta name="description" content="Resume of [Your Name], Management Information Systems student focused on cloud engineering.">
+  <title>Furkan Özen — Cloud Engineering</title>
+  <meta name="description" content="Resume of Furkan Özen, Management Information Systems student focused on cloud engineering.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <main class="page">
     <header class="hero">
-      <h1>[Your Name]</h1>
+      <p class="lang"><a href="tr.html" lang="tr">Türkçe</a></p>
+      <h1>Furkan Özen</h1>
       <p class="role">Aspiring Cloud Engineer · Management Information Systems Student</p>
       <p class="location">Bursa, Türkiye</p>
       <nav class="links" aria-label="Contact links">
-        <a href="mailto:[your.email@example.com]">Email</a>
-        <a href="https://github.com/[your-github]">GitHub</a>
-        <a href="https://www.linkedin.com/in/[your-linkedin]">LinkedIn</a>
+        <a href="mailto:frknzn05@gmail.com" data-print="frknzn05@gmail.com">Email</a>
+        <a href="https://github.com/Frknzn" data-print="github.com/Frknzn">GitHub</a>
+        <a href="https://www.linkedin.com/in/furkan-%C3%B6zen-b90b162a7" data-print="linkedin.com/in/furkan-özen-b90b162a7">LinkedIn</a>
       </nav>
     </header>
 
@@ -24,8 +25,10 @@
       <h2>Summary</h2>
       <p>
         Third-year Management Information Systems student building toward a cloud engineering career.
-        Experienced in containerized backend systems and research projects funded by TÜBİTAK.
-        This site itself runs on Azure — see the <a href="https://github.com/[your-github]/cloud-resume-azure">source and infrastructure code</a>.
+        Sole backend developer of a TÜBİTAK 1005-funded platform running on university infrastructure,
+        and principal investigator of a funded TÜBİTAK 2209-A research project.
+        This site itself runs on Azure — see the
+        <a class="repo-link" href="https://github.com/Frknzn/cloud-resume-azure" data-print="github.com/Frknzn/cloud-resume-azure">source and infrastructure code</a>.
       </p>
     </section>
 
@@ -40,30 +43,43 @@
         <p class="stack">Azure Static Web Apps · Azure Functions (Python) · Cosmos DB · Terraform · GitHub Actions</p>
         <ul>
           <li>Built this resume as a serverless app with a visitor counter API backed by Cosmos DB.</li>
-          <li>Provisioned all resources with Terraform and deployed through a GitHub Actions pipeline using OIDC.</li>
+          <li>In progress: provisioning with Terraform and CI/CD via GitHub Actions (OIDC).</li>
         </ul>
       </article>
 
       <article class="item">
         <div class="item-head">
-          <h3>Uni_Com — Multi-tenant University Communication Platform</h3>
-          <span class="meta">TÜBİTAK 1005</span>
+          <h3>Uni_Com — University Communication &amp; Alumni Platform</h3>
+          <span class="meta">TÜBİTAK 1005 · Sole backend developer</span>
         </div>
-        <p class="stack">Node.js · TypeScript · MongoDB · Redis · MinIO · Socket.IO · Docker · K3s</p>
+        <p class="stack">Node.js · TypeScript · Express · MongoDB · Redis · Socket.IO · BullMQ · MinIO · Docker · K3s</p>
         <ul>
-          <li>Containerized the application stack and migrated the database to a dedicated MongoDB server.</li>
-          <li>Built real-time messaging with Socket.IO and object storage with MinIO.</li>
-          <li>Maintained 389 automated tests across 30 suites.</li>
+          <li>Designed and built the entire backend: ~80 REST endpoints across 14 data models, covered by 640+ automated tests.</li>
+          <li>Containerized the API with a multi-stage Docker build (291 MB image) and readiness checks that verify real database, cache and storage round-trips.</li>
+          <li>Deployed on university infrastructure, with MongoDB running on an on-premises sharded K3s cluster.</li>
+          <li>Implemented real-time messaging with Socket.IO and object storage with MinIO.</li>
         </ul>
       </article>
 
       <article class="item">
         <div class="item-head">
           <h3>IoT &amp; LLM-based Agricultural Decision Support System</h3>
-          <span class="meta">TÜBİTAK-funded research</span>
+          <span class="meta">TÜBİTAK 2209-A · Principal investigator</span>
         </div>
         <ul>
-          <li>[TODO: your role and one concrete contribution]</li>
+          <li>Leading a funded undergraduate research project as principal investigator.</li>
+          <li>Prepared the research methodology, data collection instrument and project documentation.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>DOCreate</h3>
+          <span class="meta">In development</span>
+        </div>
+        <p class="stack">Google Gemini API · Google Imagen API</p>
+        <ul>
+          <li>Application that integrates Gemini for text generation and Imagen for image generation.</li>
         </ul>
       </article>
     </section>
@@ -84,14 +100,9 @@
       <dl class="skills">
         <dt>Cloud</dt><dd>Microsoft Azure (Static Web Apps, Functions, Cosmos DB)</dd>
         <dt>DevOps</dt><dd>Docker, Kubernetes (K3s), Terraform, GitHub Actions</dd>
-        <dt>Languages</dt><dd>TypeScript, Python</dd>
+        <dt>Backend</dt><dd>Node.js, Express, TypeScript, Python</dd>
         <dt>Data</dt><dd>MongoDB, Redis, Cosmos DB</dd>
       </dl>
-    </section>
-
-    <section>
-      <h2>Certifications</h2>
-      <p>[TODO: e.g. AZ-900 / AZ-104 — in progress]</p>
     </section>
 
     <footer class="footer">

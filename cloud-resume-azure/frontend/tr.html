@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Furkan Özen — Bulut Mühendisliği</title>
+  <meta name="description" content="Bulut mühendisliğine yönelen Yönetim Bilişim Sistemleri öğrencisi Furkan Özen'in özgeçmişi.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="lang"><a href="index.html" lang="en">English</a></p>
+      <h1>Furkan Özen</h1>
+      <p class="role">Bulut Mühendisi Adayı · Yönetim Bilişim Sistemleri Öğrencisi</p>
+      <p class="location">Bursa, Türkiye</p>
+      <nav class="links" aria-label="İletişim bağlantıları">
+        <a href="mailto:frknzn05@gmail.com" data-print="frknzn05@gmail.com">E-posta</a>
+        <a href="https://github.com/Frknzn" data-print="github.com/Frknzn">GitHub</a>
+        <a href="https://www.linkedin.com/in/furkan-%C3%B6zen-b90b162a7" data-print="linkedin.com/in/furkan-özen-b90b162a7">LinkedIn</a>
+      </nav>
+    </header>
+
+    <section>
+      <h2>Özet</h2>
+      <p>
+        Bulut mühendisliği alanında kariyer hedefleyen, Yönetim Bilişim Sistemleri 3. sınıf öğrencisi.
+        TÜBİTAK 1005 destekli, üniversite altyapısında çalışan bir platformun tek backend geliştiricisi
+        ve hibe almış bir TÜBİTAK 2209-A araştırma projesinin yürütücüsü.
+        Bu site Azure üzerinde çalışıyor; <a class="repo-link" href="https://github.com/Frknzn/cloud-resume-azure" data-print="github.com/Frknzn/cloud-resume-azure">kaynak ve altyapı kodu</a> herkese açık.
+      </p>
+    </section>
+
+    <section>
+      <h2>Projeler</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Cloud Resume Challenge — Azure</h3>
+          <span class="meta">2026</span>
+        </div>
+        <p class="stack">Azure Static Web Apps · Azure Functions (Python) · Cosmos DB · Terraform · GitHub Actions</p>
+        <ul>
+          <li>Bu özgeçmişi, Cosmos DB'ye bağlı bir ziyaretçi sayacı API'si olan serverless bir uygulama olarak geliştirdim.</li>
+          <li>Devam ediyor: Terraform ile altyapı kurulumu ve GitHub Actions (OIDC) ile CI/CD.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Uni_Com — Üniversite İletişim ve Mezun Platformu</h3>
+          <span class="meta">TÜBİTAK 1005 · Tek backend geliştirici</span>
+        </div>
+        <p class="stack">Node.js · TypeScript · Express · MongoDB · Redis · Socket.IO · BullMQ · MinIO · Docker · K3s</p>
+        <ul>
+          <li>Backend'in tamamını tasarlayıp geliştirdim: 14 veri modeli, yaklaşık 80 REST endpoint ve 640'tan fazla otomatik test.</li>
+          <li>API'yi multi-stage Docker build ile container'a aldım (291 MB imaj); veritabanı, önbellek ve depolama bağlantılarını gerçekten sınayan readiness kontrolleri ekledim.</li>
+          <li>Sistem üniversite altyapısında çalışıyor; MongoDB, kurum içi sharded K3s kümesinde.</li>
+          <li>Socket.IO ile gerçek zamanlı mesajlaşmayı, MinIO ile nesne depolamayı geliştirdim.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>IoT ve LLM Tabanlı Tarımsal Karar Destek Sistemi</h3>
+          <span class="meta">TÜBİTAK 2209-A · Proje yürütücüsü</span>
+        </div>
+        <ul>
+          <li>Hibe almış bir lisans araştırma projesini yürütücü olarak yönetiyorum.</li>
+          <li>Araştırma yöntemini, veri toplama aracını ve proje dokümantasyonunu hazırladım.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>DOCreate</h3>
+          <span class="meta">Geliştirme aşamasında</span>
+        </div>
+        <p class="stack">Google Gemini API · Google Imagen API</p>
+        <ul>
+          <li>Metin üretimi için Gemini, görsel üretimi için Imagen kullanan bir uygulama.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Eğitim</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>Yönetim Bilişim Sistemleri (Lisans)</h3>
+          <span class="meta">Beklenen mezuniyet: Haziran 2027</span>
+        </div>
+        <p>Bursa Uludağ Üniversitesi, İnegöl İşletme Fakültesi</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Yetkinlikler</h2>
+      <dl class="skills">
+        <dt>Bulut</dt><dd>Microsoft Azure (Static Web Apps, Functions, Cosmos DB)</dd>
+        <dt>DevOps</dt><dd>Docker, Kubernetes (K3s), Terraform, GitHub Actions</dd>
+        <dt>Backend</dt><dd>Node.js, Express, TypeScript, Python</dd>
+        <dt>Veri</dt><dd>MongoDB, Redis, Cosmos DB</dd>
+      </dl>
+    </section>
+
+    <footer class="footer">
+      <p>Ziyaretçi sayısı: <span id="visitor-count" aria-live="polite">—</span></p>
+    </footer>
+  </main>
+
+  <script src="main.js"></script>
+</body>
+</html>

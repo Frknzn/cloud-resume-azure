@@ -48,6 +48,7 @@ h3 { font-size: 1.05rem; margin: 0; }
 
 a { color: var(--accent); }
 
+.lang { margin: 0 0 8px; text-align: right; font-size: 0.9rem; }
 .role { margin: 0; font-size: 1.1rem; }
 .location { margin: 4px 0 12px; color: var(--muted); }
 .links { display: flex; gap: 16px; flex-wrap: wrap; }
@@ -81,7 +82,26 @@ ul { margin: 6px 0 0; padding-left: 20px; }
   font-size: 0.9rem;
 }
 
+@page { size: A4; margin: 14mm 16mm; }
+
 @media print {
-  .footer, .links { display: none; }
-  .page { padding: 0; }
+  :root {
+    --text: #000000;
+    --muted: #444444;
+    --accent: #000000;
+    --border: #bbbbbb;
+    --bg: #ffffff;
+  }
+  body { font-size: 11pt; line-height: 1.4; }
+  .page { padding: 0; max-width: none; }
+  h2 { margin: 18px 0 8px; }
+  .item { margin-bottom: 12px; break-inside: avoid; }
+  .footer, .lang { display: none; }
+  a { text-decoration: none; }
+  .links { gap: 4px 14px; font-size: 10pt; }
+  .links a { color: var(--muted); }
+  .links a::before { content: attr(data-print); }
+  .links a { font-size: 0; }
+  .links a::before { font-size: 10pt; }
+  .repo-link::after { content: " (" attr(data-print) ")"; }
 }
