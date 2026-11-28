@@ -6,7 +6,7 @@ async function updateVisitorCount() {
   if (!el || !API_URL) return;
 
   try {
-    const res = await fetch(API_URL, { method: "GET" });
+    const res = await fetch(API_URL, { method: "POST" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     el.textContent = Number(data.count).toLocaleString("en-US");

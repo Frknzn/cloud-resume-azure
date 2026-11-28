@@ -7,9 +7,9 @@ My resume as a serverless web app on Azure, built end to end with CI/CD and Infr
 ## Architecture
 
 ```
-Browser ──► Azure Static Web Apps (HTML/CSS/JS)
+Browser ──► Azure Storage static website ($web: HTML/CSS/JS)
    │
-   └─ fetch /api/visitors ──► Azure Function (Python, Flex Consumption)
+   └─ fetch visitor count ──► Azure Function (Python, Flex Consumption)
                                    │
                                    └──► Azure Cosmos DB for NoSQL (free tier)
 
@@ -32,7 +32,7 @@ _TODO: replace with a proper diagram (docs/architecture.png)._
 
 | Decision | Choice | Why |
 |---|---|---|
-| Hosting | Static Web Apps (Free) | Free HTTPS, global static content, GitHub integration |
+| Hosting | Azure Storage static website | Works within Azure for Students region limits; near-zero cost, built-in HTTPS on the web endpoint |
 | API | Separate Function App on Flex Consumption | Linux Consumption is legacy for new apps; separate app = explicit CORS & config |
 | Database | Cosmos DB for NoSQL, free tier | One free-tier account per subscription; throughput capped at DB level |
 | IaC | Terraform | Multi-cloud skill, widely used |
@@ -48,8 +48,8 @@ _TODO_
 
 ## Roadmap
 
-- [ ] Phase 1 — Repo, budget alert, static resume
-- [ ] Phase 2 — Static Web Apps live
+- [x] Phase 1 — Repo, budget alert, static resume
+- [x] Phase 2 — Static site live on Azure Storage
 - [ ] Phase 3 — Cosmos DB + visitor counter Function
 - [ ] Phase 4 — Tests + CI/CD with OIDC
 - [ ] Phase 5 — Terraform: rebuild everything from code
