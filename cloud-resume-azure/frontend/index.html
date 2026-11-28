@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Furkan Özen — Cloud Engineering</title>
-  <meta name="description" content="Resume of Furkan Özen, Management Information Systems student focused on cloud engineering.">
+  <title>Furkan Özen — Backend &amp; Cloud</title>
+  <meta name="description" content="Resume of Furkan Özen, final-year Management Information Systems student focused on backend and cloud systems.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
     <header class="hero">
       <p class="lang"><a href="tr.html" lang="tr">Türkçe</a></p>
       <h1>Furkan Özen</h1>
-      <p class="role">Aspiring Cloud Engineer · Management Information Systems Student</p>
+      <p class="role">Backend &amp; Cloud Developer · Management Information Systems Student</p>
       <p class="location">Bursa, Türkiye</p>
       <nav class="links" aria-label="Contact links">
         <a href="mailto:frknzn05@gmail.com" data-print="frknzn05@gmail.com">Email</a>
@@ -24,64 +24,14 @@
     <section>
       <h2>Summary</h2>
       <p>
-        Third-year Management Information Systems student building toward a cloud engineering career.
-        Sole backend developer of a TÜBİTAK 1005-funded platform running on university infrastructure,
-        and principal investigator of a funded TÜBİTAK 2209-A research project.
-        This site itself runs on Azure — see the
-        <a class="repo-link" href="https://github.com/Frknzn/cloud-resume-azure" data-print="github.com/Frknzn/cloud-resume-azure">source and infrastructure code</a>.
+        Final-year Management Information Systems student pursuing a career in backend and cloud systems.
+        Gained programming and system design experience through automation, web and mobile projects;
+        worked in a two-person backend team on a university communication and alumni platform built at the school's request,
+        and deployed it to the school's server. Currently developing skills in cloud technologies and system administration,
+        aiming to earn a Microsoft Azure certification and join teams that build and operate cloud infrastructure.
+        This site runs on Azure — see the
+        <a class="repo-link" href="https://github.com/Frknzn/cloud-resume-azure" data-print="github.com/Frknzn/cloud-resume-azure">source code</a>.
       </p>
-    </section>
-
-    <section>
-      <h2>Projects</h2>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Cloud Resume Challenge — Azure</h3>
-          <span class="meta">2026</span>
-        </div>
-        <p class="stack">Azure Static Web Apps · Azure Functions (Python) · Cosmos DB · Terraform · GitHub Actions</p>
-        <ul>
-          <li>Built this resume as a serverless app with a visitor counter API backed by Cosmos DB.</li>
-          <li>In progress: provisioning with Terraform and CI/CD via GitHub Actions (OIDC).</li>
-        </ul>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>Uni_Com — University Communication &amp; Alumni Platform</h3>
-          <span class="meta">TÜBİTAK 1005 · Sole backend developer</span>
-        </div>
-        <p class="stack">Node.js · TypeScript · Express · MongoDB · Redis · Socket.IO · BullMQ · MinIO · Docker · K3s</p>
-        <ul>
-          <li>Designed and built the entire backend: ~80 REST endpoints across 14 data models, covered by 640+ automated tests.</li>
-          <li>Containerized the API with a multi-stage Docker build (291 MB image) and readiness checks that verify real database, cache and storage round-trips.</li>
-          <li>Deployed on university infrastructure, with MongoDB running on an on-premises sharded K3s cluster.</li>
-          <li>Implemented real-time messaging with Socket.IO and object storage with MinIO.</li>
-        </ul>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>IoT &amp; LLM-based Agricultural Decision Support System</h3>
-          <span class="meta">TÜBİTAK 2209-A · Principal investigator</span>
-        </div>
-        <ul>
-          <li>Leading a funded undergraduate research project as principal investigator.</li>
-          <li>Prepared the research methodology, data collection instrument and project documentation.</li>
-        </ul>
-      </article>
-
-      <article class="item">
-        <div class="item-head">
-          <h3>DOCreate</h3>
-          <span class="meta">In development</span>
-        </div>
-        <p class="stack">Google Gemini API · Google Imagen API</p>
-        <ul>
-          <li>Application that integrates Gemini for text generation and Imagen for image generation.</li>
-        </ul>
-      </article>
     </section>
 
     <section>
@@ -96,12 +46,77 @@
     </section>
 
     <section>
+      <h2>Projects</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>AI-Powered Agricultural Decision Support System</h3>
+          <span class="meta">TÜBİTAK 2209-A · Dec 2026 – present</span>
+        </div>
+        <p class="stack">Principal investigator</p>
+        <p>Decision support system that analyzes sensor and weather data to give farmers plain-language recommendations.</p>
+        <ul>
+          <li>Wrote the research proposal and secured TÜBİTAK 2209-A funding; leading the project.</li>
+          <li>Responsible for data collection and the AI-based decision support module.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>University Communication &amp; Alumni System</h3>
+          <span class="meta">May 2026 – present</span>
+        </div>
+        <p class="stack">Backend developer · 2-person team</p>
+        <p>Closed communication system built at the school's request, running on the institution's own server.</p>
+        <ul>
+          <li>Owned the database design in a two-person backend team.</li>
+          <li>Packaged the system with Docker and deployed it to the school's server.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Cloud-Hosted Personal Resume Site (Cloud Resume Challenge)</h3>
+          <span class="meta">Nov 2026 – Dec 2026</span>
+        </div>
+        <p class="stack">Personal project</p>
+        <ul>
+          <li>Published this resume on Microsoft Azure Storage as a static website.</li>
+          <li>In progress: serverless visitor counter, infrastructure as code and automated deployment.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>AI-Powered Document Creation App</h3>
+          <span class="meta">In development</span>
+        </div>
+        <p class="stack">Personal project</p>
+        <p>Mobile app that turns photos and audio recordings into editable documents and PDFs.</p>
+        <ul>
+          <li>Built the first prototype with the Gemini API; designed the architecture of the new version.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section>
+      <h2>Courses &amp; Certificates</h2>
+      <ul class="plain">
+        <li><strong>Python for Everybody Specialization</strong> · University of Michigan · Jan 2026</li>
+        <li><strong>C Programming: Beginner to Advanced</strong> · Udemy · Jul 2025</li>
+        <li><strong>Understanding and Visualizing Data with Python</strong> · University of Michigan · Jul 2026</li>
+      </ul>
+    </section>
+
+    <section>
       <h2>Skills</h2>
       <dl class="skills">
-        <dt>Cloud</dt><dd>Microsoft Azure (Static Web Apps, Functions, Cosmos DB)</dd>
-        <dt>DevOps</dt><dd>Docker, Kubernetes (K3s), Terraform, GitHub Actions</dd>
-        <dt>Backend</dt><dd>Node.js, Express, TypeScript, Python</dd>
-        <dt>Data</dt><dd>MongoDB, Redis, Cosmos DB</dd>
+        <dt>DevOps &amp; Cloud</dt><dd>Docker, Docker Compose, Linux (Ubuntu Server), Git, GitHub</dd>
+        <dt>Backend</dt><dd>Node.js, TypeScript, Express, REST API, Socket.IO</dd>
+        <dt>Programming</dt><dd>Python, TypeScript/JavaScript, Dart, Flutter</dd>
+        <dt>Databases</dt><dd>MongoDB, Redis, SQL</dd>
+        <dt>Cloud Services</dt><dd>Microsoft Azure (Storage), Firebase</dd>
+        <dt>AI</dt><dd>LLM integration (Gemini API)</dd>
       </dl>
     </section>
 
