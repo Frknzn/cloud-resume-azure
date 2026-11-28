@@ -14,6 +14,7 @@ env:
   PROJECT_DIR: cloud-resume-azure
   FUNCTION_APP: func-crc-furkan
   SITE_STORAGE: stcrcfurkan
+  SITE_URL: https://stcrcfurkan.z1.web.core.windows.net
   PYTHON_VERSION: "3.12"
 
 jobs:
@@ -70,7 +71,6 @@ jobs:
 
       - name: Smoke test
         run: |
-          SITE_URL=$(az storage account show -n "$SITE_STORAGE" --query primaryEndpoints.web -o tsv)
           curl -fsS "$SITE_URL" | grep -q 'visitor-count'
           curl -fsS -X POST "https://${FUNCTION_APP}.azurewebsites.net/api/visitors" \
             | python -c "import json,sys; assert json.load(sys.stdin)['count'] > 0"
