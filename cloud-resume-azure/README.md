@@ -2,7 +2,7 @@
 
 My resume as a serverless web app on Azure, built end to end with CI/CD and Infrastructure as Code.
 
-**Live site:** _TODO_ · **Status:** 🚧 in progress (target: 2026-12-06)
+**Live site:** https://stcrcfurkan.z1.web.core.windows.net · **Status:** 🚧 in progress (target: 2026-12-06)
 
 ## Architecture
 
@@ -50,7 +50,7 @@ _TODO_
 
 - [x] Phase 1 — Repo, budget alert, static resume
 - [x] Phase 2 — Static site live on Azure Storage
-- [ ] Phase 3 — Cosmos DB + visitor counter Function
+- [x] Phase 3 — Cosmos DB + visitor counter Function
 - [ ] Phase 4 — Tests + CI/CD with OIDC
 - [ ] Phase 5 — Terraform: rebuild everything from code
 - [ ] Phase 6 — Docs, diagram, cleanup, v1.0

@@ -1,5 +1,5 @@
-// Visitor counter. API_URL is filled in Phase 3, once the Function App is live.
-const API_URL = "";
+// Visitor counter: POSTs to the Azure Function, which increments the count in Cosmos DB.
+const API_URL = "https://func-crc-furkan.azurewebsites.net/api/visitors";
 
 async function updateVisitorCount() {
   const el = document.getElementById("visitor-count");
