@@ -129,11 +129,11 @@ resource "azurerm_function_app_flex_consumption" "crc" {
   maximum_instance_count = 40
   instance_memory_in_mb  = 512
 
+  # AzureWebJobsStorage is managed by the platform on Flex Consumption; setting it here causes drift.
   app_settings = {
-    AzureWebJobsStorage = azurerm_storage_account.func.primary_connection_string
-    COSMOS_CONNECTION   = azurerm_cosmosdb_account.crc.primary_sql_connection_string
-    COSMOS_DB           = azurerm_cosmosdb_sql_database.crc.name
-    COSMOS_CONTAINER    = azurerm_cosmosdb_sql_container.counter.name
+    COSMOS_CONNECTION = azurerm_cosmosdb_account.crc.primary_sql_connection_string
+    COSMOS_DB         = azurerm_cosmosdb_sql_database.crc.name
+    COSMOS_CONTAINER  = azurerm_cosmosdb_sql_container.counter.name
   }
 
   site_config {
