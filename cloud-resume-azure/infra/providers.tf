@@ -20,7 +20,9 @@ terraform {
 }
 
 # Subscription is taken from ARM_SUBSCRIPTION_ID.
+# Data-plane calls (static website settings) use account keys fetched via ARM.
+# Cloud Shell's managed identity cannot issue per-account storage tokens, so
+# storage_use_azuread is left off. The GitHub pipeline still uploads with Entra ID.
 provider "azurerm" {
   features {}
-  storage_use_azuread = true
 }
